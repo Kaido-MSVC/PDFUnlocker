@@ -3,13 +3,13 @@
   "spdxVersion": "SPDX-2.3",
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
-  "documentNamespace": "https://spdx.org/spdxdocs/zlib-x64-windows-static-1.3.2#2-85cfe1bb-75f8-4719-8f9c-3378b949585c",
-  "name": "zlib:x64-windows-static@1.3.2#2 f402ea95a1fb790fb3933b5225e683a40c39d02c403cd5e9e01f660e0486fd8c",
+  "documentNamespace": "https://spdx.org/spdxdocs/zlib-x64-windows-static-1.4-ba2b8bb8-b176-407f-8e7b-7869d835cdf7",
+  "name": "zlib:x64-windows-static@1.4 93877bb0968a3cc05b788b06f2d58ae063a8f127afabfd22dad4816dbb992711",
   "creationInfo": {
     "creators": [
-      "Tool: vcpkg-2026-07-27-98d7cb0cf1f4686a3e43aa5672b6230c1d56bce8"
+      "Tool: vcpkg-2026-11-30-43a535d19973ad34883828ded8ccac274e6905ed"
     ],
-    "created": "2026-09-24T04:28:10Z"
+    "created": "2026-12-17T04:24:21Z"
   },
   "relationships": [
     {
@@ -172,7 +172,7 @@
     {
       "name": "zlib",
       "SPDXID": "SPDXRef-port",
-      "versionInfo": "1.3.2#2",
+      "versionInfo": "1.4",
       "downloadLocation": "git+https://github.com/Microsoft/vcpkg#ports/zlib",
       "homepage": "https://www.zlib.net/",
       "licenseConcluded": "Zlib",
@@ -184,14 +184,14 @@
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
-          "referenceLocator": "pkg:vcpkg/zlib@1.3.2?port_version=2&triplet=x64-windows-static&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fzlib"
+          "referenceLocator": "pkg:vcpkg/zlib@1.4?triplet=x64-windows-static&vcs_url=git%2Bhttps%3A%2F%2Fgithub.com%2FMicrosoft%2Fvcpkg%23ports%2Fzlib"
         }
       ]
     },
     {
       "name": "zlib:x64-windows-static",
       "SPDXID": "SPDXRef-binary",
-      "versionInfo": "f402ea95a1fb790fb3933b5225e683a40c39d02c403cd5e9e01f660e0486fd8c",
+      "versionInfo": "93877bb0968a3cc05b788b06f2d58ae063a8f127afabfd22dad4816dbb992711",
       "downloadLocation": "NONE",
       "licenseConcluded": "Zlib",
       "licenseDeclared": "NOASSERTION",
@@ -203,11 +203,11 @@
       "checksums": [
         {
           "algorithm": "SHA512",
-          "checksumValue": "16fea4df307a68cf0035858abe2fd550250618a97590e202037acd18a666f57afc10f8836cbbd472d54a0e76539d0e558cb26f059d53de52ff90634bbf4f47d4"
+          "checksumValue": "67f3ce120210a69aa05cece6f76d5f45b50d947c095169f0d699732d0182d7d04aec1af56a3fc6bbcc2af91a57e099cd73980b17f7d96ad90aeabbeaafbf1cbc"
         }
       ],
       "copyrightText": "NOASSERTION",
-      "downloadLocation": "git+https://github.com/madler/zlib@v1.3.2",
+      "downloadLocation": "git+https://github.com/madler/zlib@v1.4",
       "licenseConcluded": "NOASSERTION",
       "licenseDeclared": "NOASSERTION",
       "name": "madler/zlib"
@@ -220,7 +220,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "f8c54d2dfd0a37d2f6e7473b1dba86b9e5ac423f522de9021b62c6c8c226ff76"
+          "checksumValue": "eceb3e71d44c6febd2ff1d6877116b7f3f1da2fd346c8c300e8cdac8d142fd57"
         }
       ],
       "licenseConcluded": "NOASSERTION",
@@ -232,7 +232,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "ea47bb5089d792f31127ad26e780e78bb940ad4372aa2d66649a4f446a1a2b72"
+          "checksumValue": "bd7997a01c9eb49d6ed4fb2e5fc331a2700556145e66e8c9ca2b1f1e44d1ac84"
         }
       ],
       "licenseConcluded": "NOASSERTION",
@@ -256,7 +256,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "2b3c71f1615f0fa0e86d8a87713a12a794df218a90b6c3b6d625fa2f25f73716"
+          "checksumValue": "c05300341bb682e1621097822d1f411440ac530d39834a57cb7615390ba54326"
         }
       ],
       "licenseConcluded": "NOASSERTION",
@@ -268,7 +268,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "e3101aa948dfaeb1b3045d4b8e229f65cae6e277f7a86cf77cea2323e9bb8c79"
+          "checksumValue": "4c025f3c6566dbfd6a1e81957f8f00cf653c6c4f55f5a42438ed8d939bd9a8ce"
         }
       ],
       "licenseConcluded": "NOASSERTION",
@@ -287,24 +287,24 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "fileName": "./debug/lib/pkgconfig/zlib.pc",
+      "fileName": "./debug/lib/libzsd.lib",
       "SPDXID": "SPDXRef-binary-file-1",
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "e7f6ba4c73341a665a9bf0f4eee1ddfbda796db54b01ecac9ab36dd79d2c9407"
+          "checksumValue": "c3cc268e383d0dc000fe36525afc07665f6335672f217f0fd6c46750c491a229"
         }
       ],
       "licenseConcluded": "NOASSERTION",
       "copyrightText": "NOASSERTION"
     },
     {
-      "fileName": "./debug/lib/zsd.lib",
+      "fileName": "./debug/lib/pkgconfig/zlib.pc",
       "SPDXID": "SPDXRef-binary-file-2",
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "346e2080e0d431dda1ed0733b9127aa4e0bcb3cd2a73c1d57b085c9a7f97573e"
+          "checksumValue": "4fa32ec3188fa65a8cefb606f49975936901293abfd8696d3651df945ddb9c09"
         }
       ],
       "licenseConcluded": "NOASSERTION",
@@ -316,7 +316,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "d606dd3452dab7962707ddac2b0869e9bcf5affafef09c2dce5db3134f2f4ee6"
+          "checksumValue": "024cd480700feea2182e6281017069e44de1430081e7f675aa97634ad45f4671"
         }
       ],
       "licenseConcluded": "NOASSERTION",
@@ -328,7 +328,19 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "818667d6ab6a37fe7469cb06a7f0cb2c2cb2f2c948a03e5accf1a4a74bf3020a"
+          "checksumValue": "2c404dcaa08709c2a129aea18f3dad4fb5acc5cb52ef12b6223bf8e78c195801"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "fileName": "./lib/libzs.lib",
+      "SPDXID": "SPDXRef-binary-file-5",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "f07605235df86d1e7a98c531b928e469ebcbb1cf7f4d6af9bb238b6cae61574b"
         }
       ],
       "licenseConcluded": "NOASSERTION",
@@ -336,23 +348,11 @@
     },
     {
       "fileName": "./lib/pkgconfig/zlib.pc",
-      "SPDXID": "SPDXRef-binary-file-5",
-      "checksums": [
-        {
-          "algorithm": "SHA256",
-          "checksumValue": "221c4f1bb16f6076cb939713e47e8600dead0e2ac4c344be752596ff4a07f36d"
-        }
-      ],
-      "licenseConcluded": "NOASSERTION",
-      "copyrightText": "NOASSERTION"
-    },
-    {
-      "fileName": "./lib/zs.lib",
       "SPDXID": "SPDXRef-binary-file-6",
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "3d6a53d371869cda8d323541e1fe7d84de4f8ec9aaeb58253c58e4197b1d7119"
+          "checksumValue": "97ef46840686e9c9d9b97195918baefa04c7e0b2547338c3d9547d15e9160cfd"
         }
       ],
       "licenseConcluded": "NOASSERTION",
@@ -448,7 +448,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "5eebcb61a9c1ef91ff6c8e6d37b32554f5eefff825b190b1b5e5982f35d87534"
+          "checksumValue": "60ef26d755e81534829b19039ef6bbf51a135ed19808cd42cc49e1ac280817ea"
         }
       ],
       "licenseConcluded": "NOASSERTION",
@@ -484,7 +484,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "2b3c71f1615f0fa0e86d8a87713a12a794df218a90b6c3b6d625fa2f25f73716"
+          "checksumValue": "c05300341bb682e1621097822d1f411440ac530d39834a57cb7615390ba54326"
         }
       ],
       "licenseConcluded": "NOASSERTION",
@@ -496,7 +496,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "218690b327af2e792c6a5bb271ce93a4c128cf8143edfef105e40b4e84d7431d"
+          "checksumValue": "5ad587e5b62a437e14711e8cddbe402596954523948cd2bbccc52f239ffed8eb"
         }
       ],
       "licenseConcluded": "NOASSERTION",
@@ -508,7 +508,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "70a6e9f4e7cd45349ec618496620f846c90932f6bfbbd88310d0944ca17d85a1"
+          "checksumValue": "1487357999709494bc812e705fdc8a4f06c65072a87b4bc7d55e6d669efe0550"
         }
       ],
       "licenseConcluded": "NOASSERTION",
@@ -520,7 +520,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "72020958c9a8061db12964ad703724b4611bc39f8b8c2a6760e1dff3cd34031e"
+          "checksumValue": "a67652dd789fa7e4ad6a45e5d9edd923e428ad66a7d3f439cb2c01b467dfb216"
         }
       ],
       "licenseConcluded": "NOASSERTION",
@@ -532,7 +532,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "8ddf51626c5c602e5877c26fc8e1f9918bae6cc6558f43e0d7d24986dc4fb809"
+          "checksumValue": "ec2732bffbd5cbdac195a57d793bc9c806aefa95d0c4617b041c6182e0feec34"
         }
       ],
       "licenseConcluded": "NOASSERTION",
@@ -544,7 +544,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "f27b30ddc7e89d8f8041192457820f06f86a2773198091a73154430d13c4bbc1"
+          "checksumValue": "db6eead0adf598d1858e093afa61b2c1a700cc5d5ae7d992939a9de488914512"
         }
       ],
       "licenseConcluded": "NOASSERTION",
@@ -556,7 +556,7 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "365cece0f1b99846ce43a5648520cc9acf296aaabe74e4bbaba9dc84de921c36"
+          "checksumValue": "b49d8f25b5b4c8382d2d5dcc2bff3e4a8b8a13d6901e9fa4c0a44b0bd45e62c9"
         }
       ],
       "licenseConcluded": "NOASSERTION",

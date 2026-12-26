@@ -61,7 +61,7 @@ class PortableTests(unittest.TestCase):
             result = subprocess.run([core.Qpdf().executable, '--version'], capture_output=True,
                                     timeout=10, creationflags=subprocess.CREATE_NO_WINDOW)
             self.assertEqual(result.returncode, 0)
-            self.assertIn(b'12.4.2', result.stdout)
+            self.assertIn(b'12.4.4', result.stdout)
 
 
 if __name__ == '__main__':

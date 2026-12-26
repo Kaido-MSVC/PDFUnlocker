@@ -1,17 +1,17 @@
-# PDFUnlocker v1.0.3 Security Update — Windows x64
+# PDFUnlocker v1.0.4 — Windows x64
 
 離線 PDF 批次解鎖桌面工具，支援多檔、資料夾掃描與個別密碼詢問。設有開啟密碼的 PDF 須提供有效密碼，同名輸出會另行編號。作者與發布者：**Kaido-MSVC**。
 
 ## 下載與使用
 
-目前穩定版為 v1.0.3 Security Update，適用 Windows x64。 [GitHub Release v1.0.3](https://github.com/Kaido-MSVC/PDFUnlocker/releases/tag/v1.0.3)
+目前版本為 v1.0.4，適用 Windows x64。 [GitHub Release v1.0.4](https://github.com/Kaido-MSVC/PDFUnlocker/releases/tag/v1.0.4)
 
-- 下載免安裝分享版，完整解壓後執行 `PDFUnlocker-v1.0.3-Portable/PDFUnlocker/PDFUnlocker.exe`。 [Portable ZIP](https://github.com/Kaido-MSVC/PDFUnlocker/releases/download/v1.0.3/PDFUnlocker-v1.0.3-Portable-Windows-x64.zip)
-- 以 PowerShell 計算 ZIP 的 SHA-256，再核對清單中同一個 ZIP 檔名對應的值。 [SHA256SUMS.txt](https://github.com/Kaido-MSVC/PDFUnlocker/releases/download/v1.0.3/SHA256SUMS.txt)
+- 下載免安裝分享版，完整解壓後執行 `PDFUnlocker-v1.0.4-Portable/PDFUnlocker/PDFUnlocker.exe`。 [Portable ZIP](https://github.com/Kaido-MSVC/PDFUnlocker/releases/download/v1.0.4/PDFUnlocker-v1.0.4-Portable-Windows-x64.zip)
+- 以 PowerShell 計算 ZIP 的 SHA-256，再核對清單中同一個 ZIP 檔名對應的值。 [SHA256SUMS.txt](https://github.com/Kaido-MSVC/PDFUnlocker/releases/download/v1.0.4/SHA256SUMS.txt)
 - ZIP 一併提供 `source/`、授權與驗收紀錄。也可從 Release 頁面的 Source code 下載原始碼。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\PDFUnlocker-v1.0.3-Portable-Windows-x64.zip
+Get-FileHash -Algorithm SHA256 -LiteralPath .\PDFUnlocker-v1.0.4-Portable-Windows-x64.zip
 ```
 
 適用目標為 Windows 10/11 x64。Python、qpdf 與所需執行階段隨附，不必另行安裝或設定 PATH。請保留完整資料夾，尤其 `_internal` 與 `licenses`，不要只複製 EXE。詳細操作見 [使用說明](使用說明.md)。
@@ -21,6 +21,12 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\PDFUnlocker-v1.0.3-Portable-Window
 3. 按「開始解鎖」，結果存到各原檔旁的 `Unlocked` 資料夾。同名自動加 `(2)`、`(3)`，不覆蓋原檔或既有輸出。
 
 需要開啟密碼的 PDF 仍須提供有效密碼。密碼透過標準輸入傳給 qpdf。程式拒絕換行與 NUL，並略過掃描中的 `Unlocked`、符號連結與目錄接合點。取消會終止目前的 qpdf 子程序並清理暫存檔。各階段的 qpdf 子程序逾時上限為 5 分鐘。
+
+## v1.0.4 維護更新
+
+- 內附 qpdf 更新為 12.4.4，包含上游對特製 PDF 的多項安全修正。
+- 建置環境更新為 Python 3.14.11，處理邏輯與操作方式不變。
+- 移除封裝中重複的 `qpdf30.dll`，縮小下載與解壓後的大小。
 
 ## v1.0.3 安全變更
 
@@ -33,7 +39,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\PDFUnlocker-v1.0.3-Portable-Window
 
 ## 建置
 
-Python 3.14.10 x64、CustomTkinter 6.0.0、Pillow 13.0.0、PyInstaller 6.22.3，內附 qpdf 12.4.2。完整建置套件版本與 Windows x64 wheel 雜湊見 [requirements.lock.txt](source/requirements.lock.txt)。
+Python 3.14.11 x64、CustomTkinter 6.0.0、Pillow 13.0.0、PyInstaller 6.22.3，內附 qpdf 12.4.4。完整建置套件版本與 Windows x64 wheel 雜湊見 [requirements.lock.txt](source/requirements.lock.txt)。
 
 在 `source` 目錄執行：
 
@@ -44,7 +50,7 @@ $python = '..\.venv-pdfunlocker-314\Scripts\python.exe'
 .\build.ps1 -Python $python
 ```
 
-建置前會驗證 `source/tools/qpdf` 中五個官方二進位檔的 SHA-256。檔案缺失或雜湊不符時會停止建置。預設輸出位於專案根目錄 `app/`，可用 `-DistPath` 指定獨立目錄。從 `source/` 可執行 `python -m unittest discover -v`。
+建置前會驗證 `source/tools/qpdf` 中五個官方二進位檔的 SHA-256。檔案缺失或雜湊不符時會停止建置。封裝後會移除 `_internal` 根目錄中與 `_internal/tools/qpdf` 內容相同的 `qpdf30.dll`，兩者不同時會停止建置。預設輸出位於專案根目錄 `app/`，可用 `-DistPath` 指定獨立目錄。從 `source/` 可執行 `python -m unittest discover -v`。
 
 ## 授權
 

@@ -1,0 +1,66 @@
+test_128_bit_encryption (test_core.CoreTests.test_128_bit_encryption) ... ok
+test_bad_password_characters (test_core.CoreTests.test_bad_password_characters) ... ok
+test_cancel_during_prompt (test_core.CoreTests.test_cancel_during_prompt) ... ok
+test_cancel_remaining_finishes_current (test_core.CoreTests.test_cancel_remaining_finishes_current) ... ok
+test_collision_preserves_existing (test_core.CoreTests.test_collision_preserves_existing) ... ok
+test_corrupt_and_missing_continue (test_core.CoreTests.test_corrupt_and_missing_continue) ... ok
+test_failed_verification_never_publishes (test_core.CoreTests.test_failed_verification_never_publishes) ... ok
+test_individual_skip_and_no_password_file (test_core.CoreTests.test_individual_skip_and_no_password_file) ... ok
+test_launch_error_is_sanitized (test_core.CoreTests.test_launch_error_is_sanitized) ... ok
+test_missing_qpdf (test_core.CoreTests.test_missing_qpdf) ... ok
+test_output_failure_cleans_temp (test_core.CoreTests.test_output_failure_cleans_temp) ... ok
+test_output_folder_is_file (test_core.CoreTests.test_output_folder_is_file) ... ok
+test_owner_password_accepted (test_core.CoreTests.test_owner_password_accepted) ... ok
+test_password_only_in_pipe_and_no_shell (test_core.CoreTests.test_password_only_in_pipe_and_no_shell) ... ok
+test_recursive_deduplicate_exclude_output (test_core.CoreTests.test_recursive_deduplicate_exclude_output) ... ok
+test_types_unicode_and_original_hashes (test_core.CoreTests.test_types_unicode_and_original_hashes) ... ok
+test_wrong_common_retry_then_success (test_core.CoreTests.test_wrong_common_retry_then_success) ... ok
+test_bundle_exists (test_portable.PortableTests.test_bundle_exists) ... ok
+test_bundle_runs_without_path (test_portable.PortableTests.test_bundle_runs_without_path) ... ok
+test_explicit_absolute_override (test_portable.PortableTests.test_explicit_absolute_override) ... ok
+test_frozen_resource_location (test_portable.PortableTests.test_frozen_resource_location) ... ok
+test_invalid_explicit_override (test_portable.PortableTests.test_invalid_explicit_override) ... ok
+test_missing_bundle_rejects_path_and_cwd (test_portable.PortableTests.test_missing_bundle_rejects_path_and_cwd) ... ok
+test_abnormal_exit_uses_only_status_code (test_security.SubprocessSecurityTests.test_abnormal_exit_uses_only_status_cod
+e) ... ok
+test_large_stdout_and_stderr_are_drained (test_security.SubprocessSecurityTests.test_large_stdout_and_stderr_are_draine
+d) ... ok
+test_real_child_cancellation_and_cleanup (test_security.SubprocessSecurityTests.test_real_child_cancellation_and_cleanu
+p) ... ok
+test_real_child_timeout_and_cleanup (test_security.SubprocessSecurityTests.test_real_child_timeout_and_cleanup) ... ok
+test_cancel_after_decrypt_skips_both_verifications (test_security.WindowsSecurityTests.test_cancel_after_decrypt_skips_
+both_verifications) ... ok
+test_junctions_at_selected_root_nested_and_output (test_security.WindowsSecurityTests.test_junctions_at_selected_root_n
+ested_and_output) ... ok
+test_marker_volume_without_named_streams (test_security.WindowsSecurityTests.test_marker_volume_without_named_streams) 
+... ok
+test_marker_write_failure_never_publishes (test_security.WindowsSecurityTests.test_marker_write_failure_never_publishes
+) ... ok
+test_motw_read_access_error_never_publishes (test_security.WindowsSecurityTests.test_motw_read_access_error_never_publi
+shes) ... ok
+test_motw_with_and_without_marker (test_security.WindowsSecurityTests.test_motw_with_and_without_marker) ... ok
+test_path_components_cannot_move_during_qpdf_write (test_security.WindowsSecurityTests.test_path_components_cannot_move
+_during_qpdf_write) ... ok
+test_permission_denied_by_windows_acl (test_security.WindowsSecurityTests.test_permission_denied_by_windows_acl) ... ok
+test_symbolic_links_at_selected_root_file_and_output (test_security.WindowsSecurityTests.test_symbolic_links_at_selecte
+d_root_file_and_output) ... ok
+test_windows_long_path_with_unicode_and_spaces (test_security.WindowsSecurityTests.test_windows_long_path_with_unicode_
+and_spaces) ... ok
+test_directory_errors_prune_only_bad_child (test_v101.DiscoveryFaultTests.test_directory_errors_prune_only_bad_child) .
+.. ok
+test_file_errors_keep_prior_and_later_results (test_v101.DiscoveryFaultTests.test_file_errors_keep_prior_and_later_resu
+lts) ... ok
+test_top_level_error_continues_to_next_input (test_v101.DiscoveryFaultTests.test_top_level_error_continues_to_next_inpu
+t) ... ok
+test_walk_error_and_cancellation (test_v101.DiscoveryFaultTests.test_walk_error_and_cancellation) ... ok
+test_cancellation (test_v101.WorkerOutcomeTests.test_cancellation) ... ok
+test_exception_preserves_results_and_marks_unfinished (test_v101.WorkerOutcomeTests.test_exception_preserves_results_an
+d_marks_unfinished) ... ok
+test_failure_before_first_file_marks_all_pending (test_v101.WorkerOutcomeTests.test_failure_before_first_file_marks_all
+_pending) ... ok
+test_normal_completion (test_v101.WorkerOutcomeTests.test_normal_completion) ... ok
+
+----------------------------------------------------------------------
+Ran 45 tests in 8.384s
+
+OK

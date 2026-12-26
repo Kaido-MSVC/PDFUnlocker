@@ -16,7 +16,7 @@ from core import Qpdf, ProcessingError, discover, process_batch
 if ctk.DrawEngine.preferred_drawing_method == 'circle_shapes':
     ctk.DrawEngine.preferred_drawing_method = 'polygon_shapes'
 
-VERSION = '1.0.3'
+VERSION = '1.0.4'
 APP_NAME = 'PDF 批次解鎖（PDFUnlocker）'
 PUBLISHER = 'Kaido-MSVC'
 

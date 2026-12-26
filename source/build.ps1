@@ -7,7 +7,7 @@ $ErrorActionPreference = 'Stop'
 $BuildWork = $ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($BuildWork)
 $DistPath = $ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($DistPath)
 if (-not (Test-Path -LiteralPath $Python -PathType Leaf)) {
-    throw '找不到建置用 Python。請建立 Python 3.14.10 x64 虛擬環境，並依 README 安裝雜湊鎖定的套件。'
+    throw '找不到建置用 Python。請建立 Python 3.14.11 x64 虛擬環境，並依 README 安裝雜湊鎖定的套件。'
 }
 $Python = (Resolve-Path -LiteralPath $Python).Path
 $appIcon = Join-Path $PSScriptRoot 'assets/app.ico'
@@ -40,8 +40,8 @@ $notices = Join-Path $PSScriptRoot 'THIRD_PARTY_NOTICES.txt'
 foreach ($required in @($appIcon, $runtimeHook, $license, $notices, (Join-Path $PSScriptRoot 'requirements.lock.txt'))) {
     if (-not (Test-Path -LiteralPath $required -PathType Leaf)) { throw "缺少建置必要檔案：$required" }
 }
-& $Python -I -c "import platform, struct, sys; sys.exit(not (sys.version_info[:3] == (3, 14, 10) and platform.machine() == 'AMD64' and struct.calcsize('P') == 8 and sys.prefix != sys.base_prefix))"
-if ($LASTEXITCODE -ne 0) { throw '需要 Python 3.14.10 x64 虛擬環境。' }
+& $Python -I -c "import platform, struct, sys; sys.exit(not (sys.version_info[:3] == (3, 14, 11) and platform.machine() == 'AMD64' and struct.calcsize('P') == 8 and sys.prefix != sys.base_prefix))"
+if ($LASTEXITCODE -ne 0) { throw '需要 Python 3.14.11 x64 虛擬環境。' }
 & $Python -I -m pip check
 if ($LASTEXITCODE -ne 0) { throw '建置套件相依檢查失敗。' }
 
@@ -52,4 +52,16 @@ try {
     if ($LASTEXITCODE -ne 0) { throw 'PyInstaller 建置失敗。' }
 } finally {
     Pop-Location
+}
+
+# PyInstaller 會在 _internal 根目錄多放一份 qpdf30.dll；與 tools/qpdf 內的檔案相同時才移除。
+$internal = Join-Path $DistPath 'PDFUnlocker/_internal'
+$duplicateDll = Join-Path $internal 'qpdf30.dll'
+$bundledDll = Join-Path $internal 'tools/qpdf/qpdf30.dll'
+if (-not (Test-Path -LiteralPath $bundledDll -PathType Leaf)) { throw '封裝結果缺少 tools/qpdf/qpdf30.dll。' }
+if (Test-Path -LiteralPath $duplicateDll -PathType Leaf) {
+    if ((Get-FileHash -LiteralPath $duplicateDll -Algorithm SHA256).Hash -ne (Get-FileHash -LiteralPath $bundledDll -Algorithm SHA256).Hash) {
+        throw '_internal 根目錄的 qpdf30.dll 與 tools/qpdf 內的檔案不同，停止建置。'
+    }
+    Remove-Item -LiteralPath $duplicateDll -Force
 }

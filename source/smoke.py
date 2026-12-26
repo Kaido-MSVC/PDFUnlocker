@@ -29,7 +29,7 @@ def run(report: Path):
             from core import bundled_qpdf
             assert Path(qpdf.executable) == bundled_qpdf()
             data.update(qpdf_executable=qpdf.executable, path=__import__('os').environ.get('PATH'),
-                        qpdf_version='12.4.2')
+                        qpdf_version='12.4.4')
             plain, _ = qpdf.decrypt(restricted, '')
             broken = folder / '損壞.pdf'
             broken.write_bytes(b'not a pdf')
@@ -126,9 +126,9 @@ def run(report: Path):
             assert not errors, errors
             app.show_about()
             app.update()
-            assert VERSION == '1.0.3' and app.about.winfo_viewable()
+            assert VERSION == '1.0.4' and app.about.winfo_viewable()
             assert 'MIT License' in read_document('LICENSE')
-            assert 'Python 3.14.10' in read_document('THIRD_PARTY_NOTICES.txt')
+            assert 'Python 3.14.11' in read_document('THIRD_PARTY_NOTICES.txt')
             app.about.destroy()
             deep = folder
             while len(str(deep)) < 265:

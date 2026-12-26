@@ -12,6 +12,7 @@
 /PDFUnlocker/
 /archives/*.zip
 /candidate-v1.0.3/
+/candidate-v1.0.4/
 
 # Python bytecode
 __pycache__/

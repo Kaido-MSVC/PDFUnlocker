@@ -1,5 +1,13 @@
 # PDFUnlocker 版本紀錄
 
+## v1.0.4
+
+- 內附 qpdf 由 12.4.2 更新為 12.4.4，包含上游對特製 PDF 的多項安全修正。
+- 建置用 Python 由 3.14.10 更新為 3.14.11。
+- 建置套件 packaging 更新為 26.4，pyinstaller-hooks-contrib 更新為 2026.11。
+- 移除 `_internal` 根目錄中重複的 `qpdf30.dll`，刪除前會核對 SHA-256。
+- 依實際隨附檔案更新第三方元件版本與授權資料。
+
 ## v1.0.3 Security Update
 
 - 封裝版只啟動預期目錄中的 qpdf，缺少執行檔或必要 DLL 時停止處理。
